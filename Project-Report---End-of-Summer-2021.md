@@ -58,9 +58,9 @@ More details on the process can be found in the documentation, however a quick o
 5. `Phobos` is then used to export the scene in a desired format. (eg. `URDF` or `SDF`) Care must be taken to ensure that all the files and folders are in a layout that the importing program expects.
 6. The resulting files are then imported into the program of choice, and errors are checked to ensure that scene was created correctly. (Common errors include: bad relative file pathing convention, object clipping, bad inertial values, texture and UV issues, etc.)
 
-This method is both much faster than any alternative methods found (most URDF-type scenes are assembled in XML by hand) and offers a greater degree of flexibility to creation (ability to iterate on models, many formats to export, ability to 'pre-rig' objects with articulation and import them into scene files). However, storing scenes as 'robots' (in reference to their data representation/file format) is a somewhat novel concept and can result in unexpected behavior at time, especially when importing into new un-tested programs. As described in a later section, this tradeoff was made simply because there was not a better option available, as a 'universal' format for scenes was a main point for this project.
+This method is both much faster than any alternative methods found (most URDF-type models are assembled in XML by hand) and offers a greater degree of flexibility to creation (ability to iterate on models, many formats to export, ability to 'pre-rig' objects with articulation and import them into scene files). However, storing scenes as 'robots' (in reference to their data representation/file format) is a somewhat novel concept and can result in unexpected behavior at times, especially when importing into new un-tested programs. As described in a later section, this tradeoff was made simply because there was not a better option available, as a 'universal' format for scenes was a main point for this project.
 
-Building these scenes as robots allows for great visualization of certain properties of the scene that are typically modified in a text editor.
+Building these scenes as robots allows for great visualization of certain properties of the scenes that are typically modified in a text editor.
 
 ## [2] Project Description & Work Done
 
@@ -68,7 +68,7 @@ The original proposal for this summer project was along the following:
 
     To create a library of virtual environments that could be used within future robotics simulations and tests.
 
-This goal raises several basic requirements for a scene that could be used fluidly and intuitively within our simulators. It is essential that each scene:
+This goal raises several basic requirements for a scene that could be used fluidly and intuitively within the simulators. It is essential that each scene:
 
 * Contains sufficiently-detailed 3D models and textures to identify objects.
 * Models are separated (detached) in such a way that objects may be moved around the scene freely.
