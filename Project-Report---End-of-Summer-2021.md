@@ -33,6 +33,15 @@ _The inertial layer, which contains dummy-objects with data describing the mass 
 
 ![inertial layer](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_inertial.png)
 
+The environments are also split into multiple "robots," as shown below. This allows for optional loading of different aspects of a scene, as well as making it simple to swap between different configurations of a scene (such as object count and placement).
+
+![kitchen_standard](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_standard.png)
+![kitchen_dynamic](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_dynamic.png)
+
+Scenes can then be loaded into various programs (such as `Gazebo`) to allow for robots simulation and testing in a dynamic environment
+
+## Creation of Scenes
+
 More details on the process can be found in the documentation, however a quick outline of the steps in creating a scene is provided here:
 
 1. A layout for a scene (walls, large static objects, etc.) is modeled in `Blender` and a static hierarchy is created for these objects.
