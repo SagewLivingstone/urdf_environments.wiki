@@ -9,7 +9,7 @@ _The words 'scene' and 'environment' will be used interchangeably in this docume
 
 ### Project Summary
 
-The result of this project is a toolchain that allows for straightforward and intuitive creation of robotics environments for use in simulators and visualizing programs. The toolchain uses common open-source software with extensions to allow for a new workflow from modeling and texturing to physical properties (such as mass and inertial values). While this kind of workflow is relatively new, it is well-embedded within already existing software to ensure that the process does not become outdated or lose relevance. The end result is the ability to create scenes such as the following example:
+The result of this project is the discovery of a toolchain/pipeline that enables a straightforward and intuitive method for creating robotics environments for use in simulators and visualizing programs. This method is unique in that it allows for defining scenes with high levels of description (eg. collision, articulation, inertia) while being _independent_ of any one simulator or visualization program (such as Gazebo or CoppeliaSim). The toolchain uses common open-source software with add-ons to allow for a new workflow from modeling and texturing to physical properties. While this kind of workflow is relatively new, it is well-embedded within already existing software to ensure that the process does not become outdated or lose relevance. The end result is the ability to create robotics scenes such as the following example:
 
 ![Example Image](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_rendered.png)
 
