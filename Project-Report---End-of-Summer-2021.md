@@ -37,6 +37,8 @@ _The inertial layer, which contains dummy-objects with data describing the mass 
 
 The environments are also split into multiple "robots," as shown below. This allows for optional loading of different aspects of a scene, as well as making it simple to swap between different configurations of a scene (such as object count and placement).
 
+_Examples of possible dynamic settings that can be added to the Kitchen scene_
+
 ![kitchen_standard](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_standard.png)
 ![kitchen_dynamic](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_dynamic.png)
 
