@@ -33,6 +33,8 @@ _The inertial layer, which contains dummy-objects with data describing the mass 
 
 ![inertial layer](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_inertial.png)
 
+## Separation of Sub-Scenes
+
 The environments are also split into multiple "robots," as shown below. This allows for optional loading of different aspects of a scene, as well as making it simple to swap between different configurations of a scene (such as object count and placement).
 
 ![kitchen_standard](https://github.com/SagewLivingstone/urdf_environments/blob/main/docs/report/images/kitchen_standard.png)
